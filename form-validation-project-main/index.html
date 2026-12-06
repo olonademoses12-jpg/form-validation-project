@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f2f0e2" />
+  <title>Create account | Bite Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="signup-shell">
+    <section class="food-panel" aria-label="Freshly made burger">
+      <div class="food-panel__topline"><span class="brand-mark" aria-hidden="true">B.</span><span>BITE CLUB</span></div>
+      <div class="food-art">
+        <span class="food-art__ring food-art__ring--one" aria-hidden="true"></span>
+        <span class="food-art__ring food-art__ring--two" aria-hidden="true"></span>
+        <img
+          src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1100&q=85"
+          alt="A juicy cheeseburger with fresh lettuce and tomato"
+        />
+      </div>
+      <div class="food-caption"><span>MADE FRESH. MADE FOR YOU.</span><span class="caption-line" aria-hidden="true"></span></div>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-wrap">
+        <p class="eyebrow">WELCOME TO BITE CLUB</p>
+        <h1>Create account</h1>
+        <p class="intro">Get started with your own little corner of something delicious.</p>
+
+        <form id="signup-form" novalidate>
+          <div class="field" data-field="name">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" aria-describedby="name-hint name-feedback" required />
+            <small id="name-hint">Accepted: 4-30 characters.</small>
+            <p class="feedback" id="name-feedback" aria-live="polite"></p>
+          </div>
+
+          <div class="field" data-field="email">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-feedback" required />
+            <p class="feedback" id="email-feedback" aria-live="polite"></p>
+          </div>
+
+          <div class="field" data-field="password">
+            <label for="password">Password</label>
+            <div class="password-input-wrap">
+              <input id="password" name="password" type="password" autocomplete="new-password" placeholder="Create a password" aria-describedby="password-feedback password-rules" required/>
+            <button type="button" class="toggle-password" aria-controls="password" aria-label="Show password">Show</button>
+            </div>
+            <p class="feedback" id="password-feedback" aria-live="polite"></p>
+            <ul class="password-rules" id="password-rules" aria-label="Password requirements">
+              <li data-rule="length">8 characters</li>
+              <li data-rule="case">Upper &amp; lowercase</li>
+              <li data-rule="number">A number</li>
+              <li data-rule="symbol">A symbol</li>
+            </ul>
+          </div>
+
+          <div class="field" data-field="confirmPassword">
+            <label for="confirm-password">Confirm password</label>
+            <div class="password-input-wrap">
+              <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Reconfirm password" aria-describedby="confirm-password-feedback" required/>
+           <button type="button" class="toggle-password" aria-controls="confirm-password" aria-label="Show password">Show</button>
+            </div>
+            <p class="feedback" id="confirm-password-feedback" aria-live="polite"></p>
+          </div>
+
+          <div class="terms-field" data-field="terms">
+            <label class="terms-control" for="terms">
+              <input id="terms" name="terms" type="checkbox" aria-describedby="terms-feedback" />
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span>I agree to the <a href="#terms" class="terms-link">terms &amp; conditions</a></span>
+            </label>
+            <p class="feedback" id="terms-feedback" aria-live="polite"></p>
+          </div>
+
+          <button class="submit-button" type="submit">Sign up <span aria-hidden="true">↗</span></button>
+          <p class="form-success" id="form-success" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="sign-in">Already have an account? <a href="#sign-in">Sign in</a> here</p>
+      </div>
+      <span class="form-index" aria-hidden="true">01 / 01</span>
+    </section>
+  </main>
+</body>
+</html>
