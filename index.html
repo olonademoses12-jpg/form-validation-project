@@ -35,7 +35,8 @@
         <form id="signup-form" novalidate>
           <div class="field" data-field="name">
             <label for="name">Name</label>
-            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" aria-describedby="name-feedback" required />
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" aria-describedby="name-hint name-feedback" required />
+            <small id="name-hint">Accepted: 4-30 characters.</small>
             <p class="feedback" id="name-feedback" aria-live="polite"></p>
           </div>
 
@@ -47,7 +48,10 @@
 
           <div class="field" data-field="password">
             <label for="password">Password</label>
-            <input id="password" name="password" type="password" autocomplete="new-password" placeholder="Create a password" aria-describedby="password-feedback password-rules" required />
+            <div class="password-input-wrap">
+              <input id="password" name="password" type="password" autocomplete="new-password" placeholder="Create a password" aria-describedby="password-feedback password-rules" required/>
+            <button type="button" class="toggle-password" aria-controls="password" aria-label="Show password">Show</button>
+            </div>
             <p class="feedback" id="password-feedback" aria-live="polite"></p>
             <ul class="password-rules" id="password-rules" aria-label="Password requirements">
               <li data-rule="length">8 characters</li>
@@ -59,7 +63,10 @@
 
           <div class="field" data-field="confirmPassword">
             <label for="confirm-password">Confirm password</label>
-            <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Enter it again" aria-describedby="confirm-password-feedback" required />
+            <div class="password-input-wrap">
+              <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Reconfirm password" aria-describedby="confirm-password-feedback" required/>
+           <button type="button" class="toggle-password" aria-controls="confirm-password" aria-label="Show password">Show</button>
+            </div>
             <p class="feedback" id="confirm-password-feedback" aria-live="polite"></p>
           </div>
 

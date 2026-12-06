@@ -167,3 +167,20 @@
   updatePasswordRules();
   updateSubmitState();
 })();
+
+// Show and hide password
+document.querySelectorAll(".toggle-password").forEach(button => {
+    button.addEventListener("click", function () {
+        const input = document.getElementById(this.getAttribute("aria-controls"));
+
+        if (input.type === "password") {
+            input.type = "text";
+            this.textContent = "Hide";
+            this.setAttribute("aria-label", "Hide password");
+        } else {
+            input.type = "password";
+            this.textContent = "Show";
+            this.setAttribute("aria-label", "Show password");
+        }
+    });
+});

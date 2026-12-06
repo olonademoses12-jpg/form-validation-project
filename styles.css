@@ -295,7 +295,7 @@ h1 {
   margin-top: 1px;
   border: 0;
   border-radius: 4px;
-  background: var(--orange);
+  background:#2563eb;
   color: #fff;
   cursor: pointer;
   font-size: 17px;
@@ -304,9 +304,9 @@ h1 {
 }
 
 .submit-button span { font-size: 19px; line-height: 1; }
-.submit-button:hover { background: var(--orange-deep); }
+.submit-button:hover { background: #1d4ed8 }
 .submit-button:active { transform: translateY(1px); }
-.submit-button:focus-visible { outline: 3px solid rgba(240, 79, 11, .28); outline-offset: 3px; }
+.submit-button:focus-visible { outline: 3px solid rgba(37, 99, 235, .28); outline-offset: 3px; }
 
 .form-success {
   margin: 0;
@@ -368,3 +368,37 @@ h1 {
   transform: none;
 }
 .submit-button:disabled:hover { background: #cfcbbf; }
+
+#name-hint {
+    display: block;
+    color: #a1a1aa;
+    font-size: 12px;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.password-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-input-wrap input {
+    width: 100%;
+    padding-right: 65px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.toggle-password:hover {
+    color: #1d4ed8;
+}
