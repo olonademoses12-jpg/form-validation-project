@@ -25,7 +25,7 @@ The form checks user input as they type and provides immediate feedback.
 2. Name Validation
 
 * The field cannot be empty.
-* Requires between 3 and 30 characters.
+* Requires between 4 and 30 characters.
 * Removes unnecessary spaces before validation.
 
 3. Email Validation
@@ -85,8 +85,8 @@ Additional improvements were included to make the form easier to use:
 
 Technologies Used
 
-* HTML5: Provides the structure of the form.
-* CSS3: Handles styling, responsive layout, and validation states.
+* HTML: Provides the structure of the form.
+* CSS: Handles styling, responsive layout, and validation states.
 * JavaScript: Controls validation rules, user feedback, password visibility, and form submission.
 
 Project Structure
